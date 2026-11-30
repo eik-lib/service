@@ -1,3 +1,10 @@
+## [5.6.21](https://github.com/eik-lib/service/compare/v5.6.20...v5.6.21) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @eik/core to v2.4.3 ([#829](https://github.com/eik-lib/service/issues/829)) ([8afefcd](https://github.com/eik-lib/service/commit/8afefcd6eab30e4095355ad7e6f316eaf1b348a0))
+
 ## [5.6.20](https://github.com/eik-lib/service/compare/v5.6.19...v5.6.20) (2026-11-23)
 
 
