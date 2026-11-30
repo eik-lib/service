@@ -1,3 +1,10 @@
+## [5.6.22](https://github.com/eik-lib/service/compare/v5.6.21...v5.6.22) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update dependency @fastify/compress to v9.3.1 ([#830](https://github.com/eik-lib/service/issues/830)) ([6c38e64](https://github.com/eik-lib/service/commit/6c38e649f7690c11e6ddeeee1d698f7c5ffc33f7))
+
 ## [5.6.21](https://github.com/eik-lib/service/compare/v5.6.20...v5.6.21) (2026-11-30)
 
 
