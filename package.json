@@ -61,7 +61,7 @@
     "@eik/prettier-config": "1.0.2",
     "@eik/semantic-release-config": "1.0.21",
     "@eik/typescript-config": "1.0.2",
-    "@types/readable-stream": "4.0.24",
+    "@types/readable-stream": "4.0.25",
     "cross-env": "10.1.0",
     "eslint": "10.4.1",
     "mrmime": "2.0.1",
